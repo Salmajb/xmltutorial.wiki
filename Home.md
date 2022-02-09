@@ -10,7 +10,7 @@ XML syntax refers to the rules that determine how an application can be written.
 
 pic1
 
-XML declaration:
+## XML declaration:
 
 XML declaration is not a tag. It is used for the transmission of the meta data
 
@@ -20,11 +20,11 @@ XML version ="version-number "encoding = "encoding-declaration" standalone= "sta
 
 ## Attributes:
 
-Version: used version XML in this document.
+**Version**: used version XML in this document.
 
-Encoding: used encoding in this document.
+**Encoding**: used encoding in this document.
 
-Correct Design rules: Following code items to be fulfilled
+**Correct Design rules**: Following code items to be fulfilled
 
 1. Document must be well formed.
 
@@ -40,7 +40,7 @@ A document that contains an undefined tag is invalid . For example, if we never 
 
 Most browser offer a debugger that can identity poorly formed XML document.
 
-Entities:
+## Entities:
 
 Like HTML, XML offers method (called Entities) for referring to some special reserved characters (such as a greater than sign which is used for tags)
 
@@ -48,11 +48,11 @@ There are five of these characters that you should know:
 
 Entity | Character | Description
 ---|---|---
-< | < | less than sign
-> | > | greater than sign
-& | & | Ampersand
-" | " | one double quotation mark
-' | ' | one apostrophe(or single quotation mark)
+ < | < | less than sign
+ < | > | greater than sign
+ & | & | Ampersand
+ " | " | one double quotation mark
+ ' | ' | one apostrophe(or single quotation mark)
 
 
 
