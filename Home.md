@@ -30,7 +30,7 @@ XML version ="version-number "encoding = "encoding-declaration" standalone= "sta
 
 1. Document must confirm to all XML syntax rules.
 
-1.Documents must conformto sematic rules which are usually set in an XML schema or a DTD (Document type definition)
+1. Documents must conformto sematic rules which are usually set in an XML schema or a DTD (Document type definition)
 
 eg:
 
