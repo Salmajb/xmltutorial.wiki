@@ -16,8 +16,6 @@ XML declaration is not a tag. It is used for the transmission of the meta data
 
 pic2
 
-## conclusion
-
 XML version ="version-number "encoding = "encoding-declaration" standalone= "stand alone-status "
 
 An XML element is everything from the element start tag to element end tag.
@@ -119,6 +117,10 @@ xmlns: prefix="URI"
 XML schema:
 
 It is commonly known as XML schema definition(XSD). It is used to describe and validate the structure and the content of XML data. XML schema defines the elements, attributes and data type. It is like DTD but provides more control on XML structure. As there is a confusion created between the XML standard schema W3C and the usage of the same term to describe the general language, a part of the programmers use the term  XSD to define the scheme.
+
+## conclusion
+
+XML simplifies data sharing, data transport, platform changes, data availability. With XML, data can be available to all kinds of "reading machines" like people, computers, voice machines, news feeds, etc.
 
 
 
