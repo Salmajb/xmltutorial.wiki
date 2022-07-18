@@ -118,7 +118,7 @@ XML schema:
 
 It is commonly known as XML schema definition(XSD). It is used to describe and validate the structure and the content of XML data. XML schema defines the elements, attributes and data type. It is like DTD but provides more control on XML structure. As there is a confusion created between the XML standard schema W3C and the usage of the same term to describe the general language, a part of the programmers use the term  XSD to define the scheme.
 
-## conclusion
+## Conclusion
 
 XML simplifies data sharing, data transport, platform changes, data availability. With XML, data can be available to all kinds of "reading machines" like people, computers, voice machines, news feeds, etc.
 
