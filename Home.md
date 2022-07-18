@@ -16,6 +16,8 @@ XML declaration is not a tag. It is used for the transmission of the meta data
 
 pic2
 
+## conclusion
+
 XML version ="version-number "encoding = "encoding-declaration" standalone= "stand alone-status "
 
 An XML element is everything from the element start tag to element end tag.
